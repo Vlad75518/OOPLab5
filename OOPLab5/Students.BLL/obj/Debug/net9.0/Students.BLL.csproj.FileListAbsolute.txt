@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\bin\Debug\net9.0\Students.BLL.deps.json
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\bin\Debug\net9.0\Students.BLL.dll
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\bin\Debug\net9.0\Students.BLL.pdb
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.AssemblyInfo.cs
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.dll
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\refint\Students.BLL.dll
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\Students.BLL.pdb
+C:\Users\User\Desktop\OOPLabs\OOPLab5\Students.BLL\obj\Debug\net9.0\ref\Students.BLL.dll

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Students.BLL/Students.BLL.csproj" />
+  <Project Path="Students.DAL/Students.DAL.csproj" />
+  <Project Path="Students.PL/Students.PL.csproj" />
+  <Project Path="Students.Tests/Students.Tests.csproj" />
+</Solution>

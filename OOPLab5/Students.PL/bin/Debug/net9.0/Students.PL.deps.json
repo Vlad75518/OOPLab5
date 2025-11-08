@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Students.PL/1.0.0": {
+        "dependencies": {
+          "Students.BLL": "1.0.0",
+          "Students.DAL": "1.0.0"
+        },
+        "runtime": {
+          "Students.PL.dll": {}
+        }
+      },
+      "Students.BLL/1.0.0": {
+        "runtime": {
+          "Students.BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Students.DAL/1.0.0": {
+        "dependencies": {
+          "Students.BLL": "1.0.0"
+        },
+        "runtime": {
+          "Students.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Students.PL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Students.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Students.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
